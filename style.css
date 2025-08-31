@@ -1,0 +1,1248 @@
+.desktop-1,
+.desktop-1 * {
+  box-sizing: border-box;
+}
+.desktop-1 {
+  background: linear-gradient(
+    101.27deg,
+    rgba(255, 255, 255, 1) 6.730709969997406%,
+    rgba(153, 153, 153, 1) 100%
+  );
+  height: 8090px;
+  position: relative;
+  overflow: hidden;
+}
+.home {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 67px;
+  top: 46px;
+}
+.about {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 209px;
+  top: 46px;
+}
+.skills {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 358px;
+  top: 46px;
+}
+.experience {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 822px;
+  top: 46px;
+}
+.testimonials {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 628px;
+  top: 46px;
+}
+.contact {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 1019px;
+  top: 46px;
+}
+.projects {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 485px;
+  top: 46px;
+}
+.rectangle-1 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 113px;
+  height: 44px;
+  position: absolute;
+  left: 45px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-2 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 113px;
+  height: 44px;
+  position: absolute;
+  left: 189px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-3 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 113px;
+  height: 44px;
+  position: absolute;
+  left: 333px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-4 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 113px;
+  height: 44px;
+  position: absolute;
+  left: 477px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-5 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 158px;
+  height: 44px;
+  position: absolute;
+  left: 810px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-6 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 158px;
+  height: 44px;
+  position: absolute;
+  left: 621px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-7 {
+  background: rgba(217, 217, 217, 0.42);
+  border-radius: 10px;
+  width: 127px;
+  height: 44px;
+  position: absolute;
+  left: 999px;
+  top: 39px;
+  box-shadow: 0px 4px 4px 0px rgba(0, 0, 0, 0.25);
+}
+.rectangle-8 {
+  background: linear-gradient(
+    88.75deg,
+    rgba(255, 255, 255, 1) 0%,
+    rgba(115, 115, 115, 0.31) 76.92301273345947%
+  );
+  width: 1373px;
+  height: 855px;
+  position: absolute;
+  left: 67px;
+  top: 110px;
+}
+.image-2 {
+  width: 486px;
+  height: 868px;
+  position: absolute;
+  left: 928px;
+  top: 97px;
+  object-fit: cover;
+  aspect-ratio: 486/868;
+}
+.crafting-ideas-into-beautiful-experiences {
+  color: #000000;
+  text-align: left;
+  font-family: "Inter-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 78px;
+  top: 273px;
+}
+.i-design-intuitive-and-impactful-digital-solutions-focused-on-transforming-concepts-into-user-friendly-experiences {
+  color: #000000;
+  text-align: left;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 78px;
+  top: 452px;
+}
+.as-a-creative-designer-i-specialize-in-crafting-clean-intuitive-and-responsive-interfaces-my-goal-is-to-design-experiences-that-connect-people-with-technology-seamlessly {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 78px;
+  top: 678px;
+}
+.rectangle-9 {
+  background: #9a4f4f;
+  width: 1445px;
+  height: 376px;
+  position: absolute;
+  left: -5px;
+  top: 965px;
+}
+.about2 {
+  color: #ffffff;
+  text-align: justified;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1088px;
+}
+.about-2-span {
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+}
+.about-2-span2 {
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+}
+.i-am-a-passionate-ui-ux-designer-graphic-designer-and-creative-photographer-currently-i-am-learning-ui-ux-design-through-novitech-and-gaining-hands-on-experience-with-cod-soft-internship-projects-i-enjoy-designing-clean-simple-and-user-friendly-interfaces-creating-attractive-graphic-visuals-and-capturing-emotional-story-driven-photography-i-also-co-founded-a-startup-called-laras-photography-along-with-my-friend-together-we-specialize-in-wedding-portrait-event-and-product-photography-helping-people-capture-their-most-memorable-moments-my-core-skills-include-wireframing-prototyping-visual-design-branding-poster-design-and-photo-editing-using-tools-like-figma-canva-photoshop-and-illustrator-my-vision-is-to-blend-design-and-creativity-to-create-experiences-and-visuals-that-people-love-and-remember {
+  color: #000000;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1764px;
+  width: 1122px;
+}
+.image-3 {
+  width: 697px;
+  height: 487px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 1224px;
+  object-fit: cover;
+  aspect-ratio: 697/487;
+}
+.desktop-2 {
+  background: #ffffff;
+  width: 1440px;
+  height: 1024px;
+  position: absolute;
+  left: 1px;
+  top: 2311px;
+  overflow: hidden;
+}
+.rectangle-11 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 483.4px;
+  top: -415.26px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-12 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 734.69px;
+  top: -198px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-13 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 1170.69px;
+  top: -176px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-14 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 1581.69px;
+  top: -96px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-15 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 1749.69px;
+  top: 138px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-16 {
+  background: rgba(154, 79, 79, 0.78);
+  width: 207px;
+  height: 1944.21px;
+  position: absolute;
+  left: 1843.69px;
+  top: 457px;
+  transform-origin: 0 0;
+  transform: rotate(49.514deg) scale(1, 1);
+}
+.rectangle-17 {
+  background: #9a4f4f;
+  width: 1162px;
+  height: 779px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 106px;
+}
+.skills2 {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 169px;
+  top: 550px;
+  transform-origin: 0 0;
+  transform: rotate(-90deg) scale(1, 1);
+}
+.line-1 {
+  margin-top: -3px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 3px 0 0 0;
+  width: 72px;
+  height: 0px;
+  position: absolute;
+  left: 214px;
+  top: 478px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+}
+.what-i-do {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 146px;
+}
+.i-specialize-in-ui-ux-design-poster-creation-and-customized-album-editing-with-strong-skills-in-photo-editing-i-bring-creativity-and-detail-into-every-project-ensuring-designs-and-visuals-are-both-impactful-and-memorable {
+  color: #ffffff;
+  text-align: center;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 237px;
+  width: 1031px;
+}
+.rectangle-18 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 274px;
+  top: 337px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-22 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 274px;
+  top: 597px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-23 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 516px;
+  top: 597px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-24 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 751px;
+  top: 597px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-25 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 993px;
+  top: 597px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-19 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 516px;
+  top: 337px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-20 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 751px;
+  top: 337px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.rectangle-21 {
+  background: #9a4f4f;
+  width: 169px;
+  height: 197px;
+  position: absolute;
+  left: 987px;
+  top: 337px;
+  box-shadow: 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25), 9px 9px 4px 2px rgba(0, 0, 0, 0.25),
+    9px 9px 4px 2px rgba(0, 0, 0, 0.25);
+}
+.material-icon-theme-html {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 309px;
+  top: 374px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.devicon-css-3 {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 560px;
+  top: 374px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.skill-icons-figma-light {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 786px;
+  top: 374px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+}
+.devicon-photoshop {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 1022px;
+  top: 374px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.material-icon-theme-vscode {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 309px;
+  top: 623px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.devicon-canva {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 553px;
+  top: 623px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group2 {
+  width: 99.8%;
+  height: 99.83%;
+  position: absolute;
+  right: 0.1%;
+  left: 0.1%;
+  bottom: 0.1%;
+  top: 0.07%;
+  overflow: visible;
+}
+.skill-icons-wordpress {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+  left: 786px;
+  top: 629px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group3 {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  right: 0%;
+  left: 0%;
+  bottom: 0%;
+  top: 0%;
+  overflow: visible;
+}
+.logos-adobe-lightroom {
+  width: 102px;
+  height: 100px;
+  position: absolute;
+  left: 1020px;
+  top: 629px;
+  overflow: visible;
+  aspect-ratio: 102/100;
+}
+.html {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 322px;
+  top: 474px;
+}
+.css {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 577px;
+  top: 478px;
+}
+.figma {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 789px;
+  top: 477px;
+}
+.photoshop {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 999px;
+  top: 482px;
+}
+.v-scode {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 303px;
+  top: 729px;
+}
+.canva {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 551px;
+  top: 729px;
+}
+.wordpress {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 758px;
+  top: 732px;
+}
+.lightroom {
+  color: #ffffff;
+  text-align: justified;
+  font-family: "Itim-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 1004px;
+  top: 732px;
+}
+.my-projects {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3434px;
+}
+.testimonials2 {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 4759px;
+}
+.experience2 {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 5643px;
+}
+.contact2 {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 64px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 6978px;
+}
+.my-creative-showcase {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 3529px;
+}
+.rectangle-26 {
+  background: rgba(176, 118, 118, 0.23);
+  width: 512px;
+  height: 475px;
+  position: absolute;
+  left: 160px;
+  top: 3645px;
+}
+.rectangle-27 {
+  width: 456px;
+  height: 251px;
+  position: absolute;
+  left: 189px;
+  top: 3673px;
+  object-fit: cover;
+}
+.rectangle-28 {
+  background: rgba(176, 118, 118, 0.23);
+  width: 512px;
+  height: 475px;
+  position: absolute;
+  left: 787px;
+  top: 3635px;
+}
+.rectangle-29 {
+  width: 456px;
+  height: 251px;
+  position: absolute;
+  left: 816px;
+  top: 3663px;
+  object-fit: cover;
+}
+.rectangle-30 {
+  background: rgba(176, 118, 118, 0.23);
+  width: 512px;
+  height: 475px;
+  position: absolute;
+  left: 160px;
+  top: 4195px;
+}
+.rectangle-31 {
+  width: 456px;
+  height: 251px;
+  position: absolute;
+  left: 189px;
+  top: 4223px;
+  object-fit: cover;
+}
+.rectangle-32 {
+  background: rgba(176, 118, 118, 0.23);
+  width: 512px;
+  height: 475px;
+  position: absolute;
+  left: 787px;
+  top: 4188px;
+}
+.rectangle-33 {
+  width: 456px;
+  height: 251px;
+  position: absolute;
+  left: 816px;
+  top: 4216px;
+  object-fit: cover;
+}
+.i-created-a-responsive-website-using-frontend-technologies-to-deliver-a-clean-and-user-friendly-design {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 189px;
+  top: 4021px;
+}
+.i-create-visually-appealing-graphics-that-blend-creativity-with-clear-communication {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 189px;
+  top: 4571px;
+}
+.i-provide-customized-photo-editing-to-enhance-images-and-create-polished-professional-visuals {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 816px;
+  top: 4571px;
+}
+.i-design-creative-and-impactful-posters-that-communicate-ideas-visually-and-effectively {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 816px;
+  top: 4012px;
+  width: 449px;
+}
+.frontend-web-development {
+  color: #000000;
+  text-align: justified;
+  font-family: "JosefinSans-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 189px;
+  top: 3970px;
+  width: 366px;
+}
+.graphic-designer {
+  color: #000000;
+  text-align: justified;
+  font-family: "JosefinSans-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 189px;
+  top: 4520px;
+  width: 366px;
+}
+.customizing-photo-editing {
+  color: #000000;
+  text-align: justified;
+  font-family: "JosefinSans-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 816px;
+  top: 4520px;
+  width: 366px;
+}
+.poster-designing {
+  color: #000000;
+  text-align: justified;
+  font-family: "JosefinSans-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 816px;
+  top: 3970px;
+  width: 366px;
+}
+.rectangle-34 {
+  background: #b07676;
+  width: 422px;
+  height: 381px;
+  position: absolute;
+  left: 89px;
+  top: 5039px;
+}
+.rectangle-35 {
+  background: #b07676;
+  width: 422px;
+  height: 381px;
+  position: absolute;
+  left: 928px;
+  top: 5039px;
+}
+.rectangle {
+  background: #b07676;
+  width: 615px;
+  height: 555px;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 4952px;
+}
+.rectangle-38 {
+  background: rgba(217, 217, 217, 0);
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 282px;
+  height: 325px;
+  position: absolute;
+  left: 114px;
+  top: 5067px;
+}
+.ui-ux-design-ramalakshmi-has-a-very-clean-and-minimal-design-style-her-facebook-login-page-and-e-commerce-designs-were-simple-user-friendly-and-professional-she-understands-how-to-keep-the-user-experience-smooth-and-clear-mentor-novitech {
+  color: #ffffff;
+  text-align: center;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 121px;
+  top: 5075px;
+  width: 268px;
+  height: 298px;
+}
+.graphic-design-she-created-attractive-posters-and-social-media-designs-for-our-event-the-layouts-were-eye-catching-well-structured-and-delivered-on-time-her-creativity-in-graphic-design-is-impressive-event-coordinator {
+  color: #ffffff;
+  text-align: center;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 496px;
+  top: 5043px;
+  width: 448px;
+}
+.rectangle-37 {
+  background: rgba(217, 217, 217, 0);
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 263px;
+  height: 325px;
+  position: absolute;
+  left: 1052px;
+  top: 5066px;
+}
+.photography-laras-photography-co-founded-by-ramalakshmi-and-her-friend-captured-our-wedding-beautifully-the-photos-were-natural-emotional-and-delivered-with-excellent-editing-highly-recommended-divyasri-sathana-clients {
+  color: #ffffff;
+  text-align: center;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1052px;
+  top: 5095px;
+  width: 263px;
+}
+.rectangle-36 {
+  background: rgba(217, 217, 217, 0);
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 1px;
+  width: 516px;
+  height: 479px;
+  position: absolute;
+  left: 456px;
+  top: 4982px;
+}
+.ellipse-1 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 171px;
+  height: 171px;
+  position: absolute;
+  left: 634px;
+  top: 4857px;
+}
+.ellipse-2 {
+  border-radius: 50%;
+  width: 142px;
+  height: 140px;
+  position: absolute;
+  left: 650px;
+  top: 4873px;
+  object-fit: cover;
+}
+.ellipse-3 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 98px;
+  height: 98px;
+  position: absolute;
+  left: 202px;
+  top: 4977px;
+}
+.ellipse-4 {
+  border-radius: 50%;
+  width: 82px;
+  height: 80px;
+  position: absolute;
+  left: 211px;
+  top: 4986px;
+  object-fit: cover;
+}
+.ellipse-5 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 98px;
+  height: 98px;
+  position: absolute;
+  left: 1126px;
+  top: 4986px;
+}
+.ellipse-6 {
+  border-radius: 50%;
+  width: 82px;
+  height: 80px;
+  position: absolute;
+  left: 1135px;
+  top: 4995px;
+  object-fit: cover;
+}
+.image-4 {
+  width: 89px;
+  height: 118.58px;
+  position: absolute;
+  left: 201.58px;
+  top: 5039px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+  object-fit: cover;
+  aspect-ratio: 89/118.58;
+}
+.image-5 {
+  width: 89px;
+  height: 118.58px;
+  position: absolute;
+  left: 1233px;
+  top: 5040px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(-1, 1);
+  object-fit: cover;
+  aspect-ratio: 89/118.58;
+}
+.line-2 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.47);
+  border-width: 1px 0 0 0;
+  width: 1440px;
+  height: 0px;
+  position: absolute;
+  left: 0px;
+  top: 4726px;
+}
+.line-3 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.47);
+  border-width: 1px 0 0 0;
+  width: 1440px;
+  height: 0px;
+  position: absolute;
+  left: 0px;
+  top: 5598px;
+}
+.line-4 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px 0 0 0;
+  width: 1196px;
+  height: 0px;
+  position: absolute;
+  left: 104px;
+  top: 5760px;
+}
+.line-5 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px 0 0 0;
+  width: 231px;
+  height: 0px;
+  position: absolute;
+  left: 435px;
+  top: 6580px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+}
+.line-7 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px 0 0 0;
+  width: 231px;
+  height: 0px;
+  position: absolute;
+  left: 435px;
+  top: 5882px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+}
+.line-6 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: #000000;
+  border-width: 1px 0 0 0;
+  width: 231px;
+  height: 0px;
+  position: absolute;
+  left: 435px;
+  top: 6231px;
+  transform-origin: 0 0;
+  transform: rotate(90deg) scale(1, 1);
+}
+.novi-tech {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 182px;
+  top: 6149px;
+}
+.cod-soft {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 182px;
+  top: 6462px;
+}
+.ui-ux-design-trainee-novitech-2025-present-currently-learning-ui-ux-design-through-novitech-gaining-hands-on-practice-in-wireframing-prototyping-and-responsive-design-exploring-tools-like-figma-canva-photoshop-to-create-user-friendly-and-attractive-interfaces-working-on-real-time-tasks-such-as-landing-pages-app-screens-and-portfolio-projects {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 476px;
+  top: 5875px;
+  width: 925px;
+}
+.ui-ux-design-trainee-novitech-2025-present-currently-learning-ui-ux-design-through-novitech-gaining-hands-on-practice-in-wireframing-prototyping-and-responsive-design-exploring-tools-like-figma-canva-photoshop-to-create-user-friendly-and-attractive-interfaces-working-on-real-time-tasks-such-as-landing-pages-app-screens-and-portfolio-projects-span {
+}
+.ui-ux-design-trainee-novitech-2025-present-currently-learning-ui-ux-design-through-novitech-gaining-hands-on-practice-in-wireframing-prototyping-and-responsive-design-exploring-tools-like-figma-canva-photoshop-to-create-user-friendly-and-attractive-interfaces-working-on-real-time-tasks-such-as-landing-pages-app-screens-and-portfolio-projects-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.ui-ux-design-intern-cod-soft-jul-2025-aug-2025-completed-a-4-week-internship-in-ui-ux-design-projects-included-facebook-login-page-email-template-restaurant-menu-card-and-e-commerce-website-improved-design-process-usability-focus-and-portfolio-building {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 484px;
+  top: 6231px;
+  width: 921px;
+}
+.ui-ux-design-intern-cod-soft-jul-2025-aug-2025-completed-a-4-week-internship-in-ui-ux-design-projects-included-facebook-login-page-email-template-restaurant-menu-card-and-e-commerce-website-improved-design-process-usability-focus-and-portfolio-building-span {
+}
+.ui-ux-design-intern-cod-soft-jul-2025-aug-2025-completed-a-4-week-internship-in-ui-ux-design-projects-included-facebook-login-page-email-template-restaurant-menu-card-and-e-commerce-website-improved-design-process-usability-focus-and-portfolio-building-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.frontend-web-development-intern-iconix-2022-worked-as-a-frontend-web-developer-intern-built-responsive-web-pages-using-html-css-collaborated-on-ui-layouts-and-integrated-user-friendly-designs {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 476px;
+  top: 6591px;
+}
+.frontend-web-development-intern-iconix-2022-worked-as-a-frontend-web-developer-intern-built-responsive-web-pages-using-html-css-collaborated-on-ui-layouts-and-integrated-user-friendly-designs-span {
+}
+.frontend-web-development-intern-iconix-2022-worked-as-a-frontend-web-developer-intern-built-responsive-web-pages-using-html-css-collaborated-on-ui-layouts-and-integrated-user-friendly-designs-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+}
+.line-8 {
+  margin-top: -1px;
+  border-style: solid;
+  border-color: rgba(0, 0, 0, 0.47);
+  border-width: 1px 0 0 0;
+  width: 1440px;
+  height: 0px;
+  position: absolute;
+  left: 0px;
+  top: 6902px;
+}
+.let-s-work-together-if-you-d-like-to-collaborate-hire-me-for-a-project-or-just-say-hello-feel-free-to-get-in-touch {
+  color: #000000;
+  text-align: justified;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: calc(50% - 536px);
+  top: 7138px;
+}
+.rectangle-39 {
+  background: #9a534f;
+  width: 1440px;
+  height: 304px;
+  position: absolute;
+  left: 0px;
+  top: 7551px;
+}
+._2025-ramalakshmi-l-ui-ux-designer-graphic-designer-photo-editor {
+  text-align: justified;
+  font-family: "JejuMyeongjo-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 7970px;
+  width: 1117px;
+  height: 37px;
+}
+._2025-ramalakshmi-l-ui-ux-designer-graphic-designer-photo-editor-span {
+  color: #000000;
+}
+._2025-ramalakshmi-l-ui-ux-designer-graphic-designer-photo-editor-span2 {
+  color: #ffffff;
+}
+.contact-details-email-ramalakshmisrinathi-gmail-com-phone-whats-app-91-9360730875-linked-in-www-linkedin-com-in-ramalakshmi-l-github-https-github-com-ramalakshmi-27 {
+  color: #ffffff;
+  text-align: center;
+  font-family: "JacquesFrancois-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 50%;
+  translate: -50%;
+  top: 7585px;
+}
+.image-6 {
+  width: 320px;
+  height: 121px;
+  position: absolute;
+  left: 95px;
+  top: 6626px;
+  object-fit: cover;
+  aspect-ratio: 320/121;
+}
+.image-7 {
+  width: 217px;
+  height: 217px;
+  position: absolute;
+  left: 146px;
+  top: 5875px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.image-8 {
+  width: 253px;
+  height: 229px;
+  position: absolute;
+  left: 104px;
+  top: 6223px;
+  object-fit: cover;
+  aspect-ratio: 253/229;
+}
